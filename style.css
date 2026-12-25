@@ -1,0 +1,205 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ffe4f0, #e9dcff);
+    min-height: 100vh;
+    padding: 30px 15px;
+    color: #493453;
+}
+
+.container {
+    max-width: 650px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 42px;
+    color: #a34c91;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #806b91;
+    font-size: 16px;
+}
+
+.task-box {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(120, 70, 130, 0.15);
+}
+
+.task-box h2 {
+    text-align: center;
+    color: #9b65b5;
+    margin-bottom: 25px;
+}
+
+#taskForm {
+    display: flex;
+    gap: 10px;
+}
+
+#taskInput {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 2px solid #ead8f3;
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+}
+
+#taskInput:focus {
+    border-color: #b47bd0;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+    padding: 12px 16px;
+    background: #c18bd9;
+    color: white;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #a66bc3;
+}
+
+.filters {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 25px 0;
+}
+
+.filter {
+    background: #f3e9fa;
+    color: #86599d;
+}
+
+.filter.active {
+    background: #a978c5;
+    color: white;
+}
+
+#taskList {
+    list-style: none;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #fff6fb;
+    padding: 13px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    border: 1px solid #f0dff1;
+}
+
+.task-item span {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+.task-item.completed span {
+    text-decoration: line-through;
+    color: #a99aaa;
+}
+
+.task-item input {
+    accent-color: #a978c5;
+    width: 17px;
+    height: 17px;
+    cursor: pointer;
+}
+
+.task-item button {
+    padding: 8px 11px;
+    font-size: 12px;
+}
+
+.delete-btn {
+    background: #e78aab;
+}
+
+.delete-btn:hover {
+    background: #d65d8c;
+}
+
+#emptyMessage {
+    text-align: center;
+    color: #a38ba9;
+    padding: 20px 5px;
+}
+
+.summary {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 10px;
+    background: #f8effc;
+    padding: 16px;
+    margin-top: 20px;
+    border-radius: 12px;
+    font-size: 13px;
+}
+
+.summary span {
+    font-weight: bold;
+    color: #985db4;
+}
+
+#clearCompleted {
+    display: block;
+    margin: 20px auto 0;
+    background: #e49abc;
+}
+
+footer {
+    text-align: center;
+    margin-top: 25px;
+    color: #806b91;
+    font-size: 13px;
+}
+
+@media (max-width: 480px) {
+    .task-box {
+        padding: 18px;
+    }
+
+    #taskForm {
+        flex-direction: column;
+    }
+
+    .filters {
+        gap: 5px;
+    }
+
+    .filter {
+        padding: 10px;
+    }
+
+    .summary {
+        flex-direction: column;
+    }
+
+    .task-item {
+        flex-wrap: wrap;
+    }
+}

@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bloom - My To Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>🌸 Bloom</h1>
+            <p>Make space for what matters.</p>
+        </header>
+
+        <section class="task-box">
+            <h2>My Daily Tasks ✨</h2>
+
+            <form id="taskForm">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Enter your task..."
+                    required
+                >
+                <button type="submit">+ Add Task</button>
+            </form>
+
+            <div class="filters">
+                <button class="filter active" data-filter="all">All</button>
+                <button class="filter" data-filter="pending">Pending</button>
+                <button class="filter" data-filter="completed">Completed</button>
+            </div>
+
+            <ul id="taskList"></ul>
+
+            <p id="emptyMessage">Your task list is empty. Add your first task! ♡</p>
+
+            <div class="summary">
+                <p>Total Tasks: <span id="totalCount">0</span></p>
+                <p>Completed: <span id="completedCount">0</span></p>
+                <p>Pending: <span id="pendingCount">0</span></p>
+            </div>
+
+            <button id="clearCompleted">Clear Completed Tasks</button>
+        </section>
+
+        <footer>
+            Made with ♡ and a little productivity.
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
